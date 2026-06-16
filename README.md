@@ -1,9 +1,9 @@
-#TicketSupport
-##Descripción
+# TicketSupport
+## Descripción
 Esta aplicación permite realizar solicitudes de soporte a un equipo técnico. En esta se pueden agregar los datos básicos y se crea una solicitud con un código de rastreo que permite la gestión de las solicitudes
 
-##Instrucciones para ejecutarlo
-1. Primero, clonar el repositorio en su ordenar local con el siguiente comando
+## Instrucciones para ejecutarlo
+1. Primero, clonar el repositorio en su ordenar local con el siguiente comando 
 ```git clone https://github.com/nidilson/WebForms-App.git```
 
 2. Ingresar con Visual Studio 2026
